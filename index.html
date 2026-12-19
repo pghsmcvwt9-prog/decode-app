@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>فك الشفرة | النسخة الفاخرة</title>
     <link rel="apple-touch-icon" sizes="180x180" href="./89D8EC72-8BD0-4244-AD76-20E894F38782.jpeg">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -20,7 +20,15 @@
 
     <!-- Canvas Confetti -->
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
-
+<style>
+  html, body {
+    width: 100%;
+    min-height: 100dvh;
+    margin: 0;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+    overflow-x: hidden;
+  }
+</style>
     <script>
         tailwind.config = {
             theme: {
